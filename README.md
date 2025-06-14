@@ -175,3 +175,43 @@ GET      /1/feeds/unread
 ## Pagination
 
 Most `GET` endpoints that return an array support `limit` and `offset` query parameter that can be used for pagination.
+
+---
+
+## Getting Started for Beginners
+
+If you’re new to APIs, this section will help you start using the Feeder API.
+
+###  What is Feeder API?
+
+The Feeder API lets you read RSS feeds, manage your subscriptions, and integrate feed data into your apps or tools.
+
+---
+
+### Step 1: Understand the Basics
+
+Feeder uses REST API and JSON format. You will interact using HTTP requests like:
+
+```bash
+GET https://feeder.co/api/feeds
+```
+Step 2: Authentication
+To make most API calls, you need to authenticate using OAuth2.
+
+To get access, email support@feeder.co and ask for a `client_id` and `client_secret`.
+
+### Step 3: Try a Sample Call
+You can try calling the API using `curl` or Hoppscotch/Postman.
+
+```
+curl -H "Authorization: Bearer YOUR_ACCESS_TOKEN" \
+     https://feeder.co/1/feeds
+```
+Replace `YOUR_ACCESS_TOKEN` with the token you get after authentication.
+
+### Want to Learn More?
+- Read more in the official docs (link not available in repo).
+- Try using sample APIs and playing with parameters.
+
+
+
