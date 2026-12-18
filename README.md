@@ -180,38 +180,36 @@ Most `GET` endpoints that return an array support `limit` and `offset` query par
 
 ## Getting Started for Beginners
 
-If you’re new to APIs, this section will help you start using the Feeder API.
+If you are new to APIs, this section walks you through your first Feeder API request.
 
-###  What is Feeder API?
+### What is the Feeder API?
 
-The Feeder API lets you read RSS feeds, manage your subscriptions, and integrate feed data into your apps or tools.
+The Feeder API lets you read your RSS feeds, manage your subscriptions, and integrate feed data into your own apps and tools.
 
----
+### Step 1: Understand the basics
 
-### Step 1: Understand the Basics
+The API is a REST API that uses JSON. All paths start at the root `https://feeder.co/1/`, for example:
 
-Feeder uses REST API and JSON format. You will interact using HTTP requests like:
+```
+GET https://feeder.co/1/feeds
+```
+
+### Step 2: Get API credentials
+
+Most calls require OAuth2 authentication. To get access, email [support@feeder.co](mailto:support@feeder.co) and ask for a `client_id` and a `client_secret`. See [Authentication](#authentication) for the full login flow.
+
+### Step 3: Send a sample request
+
+After you receive an access token, you can call the API with `curl`, Hoppscotch or Postman:
 
 ```bash
-GET https://feeder.co/api/feeds
-```
-Step 2: Authentication
-To make most API calls, you need to authenticate using OAuth2.
-
-To get access, email support@feeder.co and ask for a `client_id` and `client_secret`.
-
-### Step 3: Try a Sample Call
-You can try calling the API using `curl` or Hoppscotch/Postman.
-
-```
 curl -H "Authorization: Bearer YOUR_ACCESS_TOKEN" \
      https://feeder.co/1/feeds
 ```
-Replace `YOUR_ACCESS_TOKEN` with the token you get after authentication.
 
-### Want to Learn More?
-- Read more in the official docs (link not available in repo).
-- Try using sample APIs and playing with parameters.
+Replace `YOUR_ACCESS_TOKEN` with the token you receive after authentication.
 
+### Next steps
 
-
+- Review the [Conventions](#conventions) for the JSON structure and error format.
+- Try the other endpoints, such as `GET /1/folders`, and experiment with `limit` and `offset` for [pagination](#pagination).
